@@ -5,7 +5,7 @@
 I'll be testing Github out as a home for us to use as a framework as we look to build a Small Developer Coalition.
 
 #Quick Git Glossary
-git repository (folder)  
+git repository "repo" (project)  
 commit (save)  
 push (upload)  
 README (instructions on how to contribute)  
