@@ -1,6 +1,7 @@
 #Welcome.
 
 #This is a template for the Small Developers to use for their development projects
+##Fork this project ("repo") to make changes and submit a pull request so I can merge it to this Master repo.
 
 I'll be testing Github out as a home for us to use as a framework as we look to build a Small Developer Coalition.
 
