@@ -9,7 +9,7 @@ git repository (folder)
 commit (save)  
 push (upload)  
 README (instructions on how to contribute)  
-fork (makes a copy of)  
+fork (makes a copy of). You use a fork to make changes to the main project and experiment, you then make a pull request so that your changes merge with the Master. For example, fork this repo to make changes to the template that you'd like incorporated. When managing your own project, clone this template repo and have your collaborators fork your clone.
 clone (downloads)   
 pull request (a request for you to "pull" from her fork, i.e.,   to accept her contribution)  
 pull (merge)  
