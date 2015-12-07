@@ -13,7 +13,7 @@ fork (makes a copy of)
 clone (downloads)   
 pull request (a request for you to "pull" from her fork, i.e.,   to accept her contribution)  
 pull (merge)  
-issues (point out mistakes, suggest improvements, etc)  
+issues (point out mistakes, suggest improvements, etc). Note that issues have labels and milestones associated with them.  
 
 #Quick Narrative Describing the Practice of Git
 >Since GitHub has gone mainstream now,  with authors, politicians, activists, etc. using it for all kinds of collaborative document editing / publishing / reviewing, I can understand where this question comes from. If you're not a programmer yourself the language can seem very strange. Here's an example:
